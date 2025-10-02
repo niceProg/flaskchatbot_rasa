@@ -1,0 +1,13 @@
+{
+  "0": "ask_alur_pengajuan",
+  "1": "ask_biaya",
+  "2": "ask_syarat_ktp",
+  "3": "cek_status_pengajuan",
+  "4": "cek_waktu_pengajuan",
+  "5": "daftar_antrian",
+  "6": "goodbye",
+  "7": "greet",
+  "8": "lupa_akun",
+  "9": "minta_kontak",
+  "10": "thanks"
+}

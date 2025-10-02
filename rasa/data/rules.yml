@@ -1,0 +1,17 @@
+version: "3.1"
+
+rules:
+- rule: Menjawab sapaan
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Menjawab terima kasih
+  steps:
+    - intent: thanks
+    - action: utter_thanks
+
+- rule: Menjawab keluar
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye

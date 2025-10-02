@@ -1,0 +1,72 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hai
+    - halo
+    - assalamualaikum
+    - selamat pagi
+    - hi bot
+    - permisi
+
+- intent: goodbye
+  examples: |
+    - sampai jumpa
+    - terima kasih
+    - makasih ya
+    - bye
+
+- intent: ask_syarat_ktp
+  examples: |
+    - apa saja syarat pencetakan KTP?
+    - dokumen yang dibutuhkan apa?
+    - syarat bikin ktp apa?
+
+- intent: ask_alur_pengajuan
+  examples: |
+    - bagaimana alur pengajuan KTP?
+    - langkah-langkahnya gimana?
+    - prosesnya seperti apa?
+
+- intent: ask_biaya
+  examples: |
+    - apakah layanan ini gratis?
+    - ada biaya bikin KTP?
+    - bayar berapa?
+
+- intent: cek_status_pengajuan
+  examples: |
+    - bagaimana cara cek status?
+    - status pengajuan saya gimana?
+    - sudah diverifikasi belum?
+
+- intent: cek_waktu_pengajuan
+  examples: |
+    - berapa lama prosesnya?
+    - kapan bisa diambil?
+    - butuh berapa hari?
+
+- intent: minta_kontak
+  examples: |
+    - bagaimana cara menghubungi admin?
+    - kontak layanan Dukcapil
+    - ada nomor whatsapp?
+
+- intent: lupa_akun
+  examples: |
+    - saya lupa password
+    - gimana reset akun?
+    - tidak bisa login
+
+- intent: daftar_antrian
+  examples: |
+    - saya mau daftar antrian
+    - gimana cara ambil nomor antrian online?
+    - cara booking jadwal pencetakan KTP?
+
+- intent: thanks
+  examples: |
+    - makasih
+    - sangat membantu
+    - thank you

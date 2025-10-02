@@ -1,0 +1,83 @@
+{
+     "intents": [
+          {
+               "tag": "greeting",
+               "patterns": ["hai", "halo", "hello", "assalamualaikum", "selamat pagi", "selamat siang", "selamat sore", "selamat malam", "pagi", "siang", "sore", "malam", "hi bot", "permisi", "ada orang?", "ada yang bisa bantu?"],
+               "responses": ["Halo! Ada yang bisa saya bantu seputar layanan KTP-el?", "Hai, selamat datang di layanan KTP-el online.", "Halo, silakan ajukan pertanyaan Anda."]
+          },
+          {
+               "tag": "goodbye",
+               "patterns": ["bye", "sampai jumpa", "terima kasih", "dadah", "see you", "goodbye", "sampai nanti", "makasih ya", "sampai bertemu lagi", "oke makasih", "thank you", "udah cukup", "keluar", "exit"],
+               "responses": ["Terima kasih telah menggunakan layanan kami.", "Sampai jumpa, semoga harimu menyenangkan!", "Silakan kembali jika butuh bantuan lainnya."]
+          },
+          {
+               "tag": "faq_syarat",
+               "patterns": [
+                    "apa saja syarat pencetakan ktp?",
+                    "dokumen yang dibutuhkan apa?",
+                    "berkas apa yang harus diupload?",
+                    "syarat cetak ktp apa saja?",
+                    "persyaratan pengajuan ktp",
+                    "syarat bikin ktp apa?",
+                    "dokumen untuk cetak ktp",
+                    "upload dokumen apa aja?",
+                    "apa aja berkasnya?",
+                    "perlu swafoto gak?",
+                    "butuh surat kehilangan gak?"
+               ],
+               "responses": ["Dokumen yang dibutuhkan: Kartu Keluarga, KTP lama (jika ada), Surat Kehilangan dari kepolisian (jika KTP hilang), dan Swafoto dengan KK & KTP lama."]
+          },
+          {
+               "tag": "faq_alur",
+               "patterns": [
+                    "bagaimana alur pengajuan ktp?",
+                    "alur proses cetak ktp",
+                    "langkah pengajuan ktp el",
+                    "proses pengajuan ktp",
+                    "step by step pengajuan ktp",
+                    "alur bikin ktp gimana?",
+                    "apa langkah-langkahnya?",
+                    "prosedur pengajuan ktp gimana?"
+               ],
+               "responses": ["Alur pengajuan: 1. Isi formulir online, 2. Upload dokumen, 3. Tunggu verifikasi petugas, 4. Datang ke kantor sesuai jadwal jika sudah disetujui."]
+          },
+          {
+               "tag": "faq_biaya",
+               "patterns": ["apakah layanan ini gratis?", "berapa biaya cetak ktp?", "bayar berapa untuk cetak ktp?", "ada biaya untuk bikin ktp?", "gratis gak?", "ktp gratis kan?", "perlu bayar gak?"],
+               "responses": ["Layanan pengajuan dan pencetakan KTP-el ini gratis, tidak dipungut biaya apapun."]
+          },
+          {
+               "tag": "faq_status",
+               "patterns": [
+                    "bagaimana cara cek status pengajuan?",
+                    "status pengajuan saya",
+                    "cek status permohonan",
+                    "apakah pengajuan saya sudah diproses?",
+                    "sudah sampai mana proses ktp saya?",
+                    "sudah diverifikasi belum?",
+                    "status saya apa?"
+               ],
+               "responses": ["Untuk cek status, silakan login ke akun Anda lalu klik menu 'Lihat Status Permintaan'."]
+          },
+          {
+               "tag": "faq_waktu",
+               "patterns": ["berapa lama proses cetak ktp?", "kapan ktp saya jadi?", "lama proses pengajuan ktp", "berapa hari jadi ktp?", "kapan bisa diambil?", "butuh berapa hari?", "berapa waktu yang dibutuhkan?"],
+               "responses": ["Proses pengajuan KTP-el biasanya memakan waktu 3-5 hari kerja setelah dokumen diverifikasi."]
+          },
+          {
+               "tag": "faq_kontak",
+               "patterns": ["bagaimana cara menghubungi admin?", "kontak layanan ktp", "ada nomor whatsapp?", "bisa hubungi lewat email?", "nomor telepon layanan ktp", "bisa kontak petugas?", "cara chat admin", "cs nya ada?"],
+               "responses": ["Anda dapat menghubungi admin melalui WhatsApp di 0812-xxxx-xxxx atau email layanan@ktp-el.go.id."]
+          },
+          {
+               "tag": "faq_login",
+               "patterns": ["bagaimana cara daftar?", "cara login ke website", "saya lupa password", "tidak bisa masuk akun", "bagaimana reset password?", "gimana daftar akun?", "lupa sandi", "reset akun saya"],
+               "responses": ["Untuk daftar, klik tombol 'Daftar' di halaman utama. Jika lupa password, gunakan fitur 'Lupa Password' di halaman login."]
+          },
+          {
+               "tag": "thanks",
+               "patterns": ["terima kasih", "makasih", "thanks", "thank you", "terima kasih banyak", "makasih banget", "sangat membantu"],
+               "responses": ["Sama-sama! Jika ada pertanyaan lain, silakan ditanyakan.", "Senang bisa membantu Anda."]
+          }
+     ]
+}

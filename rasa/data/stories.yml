@@ -1,0 +1,57 @@
+version: "3.1"
+
+stories:
+- story: sapaan awal
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: tanya syarat
+  steps:
+    - intent: ask_syarat_ktp
+    - action: utter_syarat_ktp
+
+- story: tanya alur
+  steps:
+    - intent: ask_alur_pengajuan
+    - action: utter_alur_pengajuan
+
+- story: tanya biaya
+  steps:
+    - intent: ask_biaya
+    - action: utter_biaya
+
+- story: tanya status
+  steps:
+    - intent: cek_status_pengajuan
+    - action: utter_status
+
+- story: tanya durasi
+  steps:
+    - intent: cek_waktu_pengajuan
+    - action: utter_waktu
+
+- story: minta kontak admin
+  steps:
+    - intent: minta_kontak
+    - action: utter_kontak
+
+- story: lupa akun
+  steps:
+    - intent: lupa_akun
+    - action: utter_lupa_akun
+
+- story: daftar antrian
+  steps:
+    - intent: daftar_antrian
+    - action: utter_daftar_antrian
+
+- story: ucapan terima kasih
+  steps:
+    - intent: thanks
+    - action: utter_thanks
+
+- story: perpisahan
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye

@@ -1,0 +1,50 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_syarat_ktp
+  - ask_alur_pengajuan
+  - ask_biaya
+  - cek_status_pengajuan
+  - cek_waktu_pengajuan
+  - minta_kontak
+  - lupa_akun
+  - daftar_antrian
+  - thanks
+
+responses:
+  utter_greet:
+    - text: "Halo! Ada yang bisa saya bantu seputar layanan KTP-el dan Dukcapil?"
+
+  utter_goodbye:
+    - text: "Terima kasih telah menggunakan layanan kami. Semoga harimu menyenangkan!"
+
+  utter_syarat_ktp:
+    - text: "Dokumen yang dibutuhkan: KK, KTP lama, surat kehilangan (jika hilang), dan swafoto dengan KK & KTP."
+
+  utter_alur_pengajuan:
+    - text: "1. Isi formulir, 2. Upload dokumen, 3. Verifikasi, 4. Ambil KTP sesuai jadwal."
+
+  utter_biaya:
+    - text: "Layanan KTP elektronik ini gratis, tidak dipungut biaya."
+
+  utter_status:
+    - text: "Silakan login dan cek status permintaan Anda di dashboard akun."
+
+  utter_waktu:
+    - text: "Prosesnya sekitar 3-5 hari kerja setelah verifikasi berhasil."
+
+  utter_kontak:
+    - text: "Hubungi kami via WhatsApp: 0812-xxxx-xxxx atau email: layanan@ktp.go.id."
+
+  utter_lupa_akun:
+    - text: "Gunakan fitur 'Lupa Password' di halaman login untuk reset akun Anda."
+
+  utter_daftar_antrian:
+    - text: "Silakan kunjungi menu 'Antrian Online' untuk mendaftar jadwal pencetakan."
+
+  utter_thanks:
+    - text: "Sama-sama! Jika ada pertanyaan lain, jangan ragu untuk bertanya ya."
+
+actions: []
